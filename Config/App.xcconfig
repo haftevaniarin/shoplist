@@ -1,0 +1,7 @@
+// App identity and release numbers. Keep the bundle ID aligned with App Store Connect.
+PRODUCT_BUNDLE_IDENTIFIER = com.arinyedgarian.shoplist
+DEVELOPMENT_TEAM = 826CYUKHJN
+APP_DISPLAY_NAME = Shop List
+MARKETING_VERSION = 1.0.0
+// Increase for every new TestFlight upload of this version.
+CURRENT_PROJECT_VERSION = 1
