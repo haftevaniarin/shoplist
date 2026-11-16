@@ -28,7 +28,7 @@ struct ShoppingListView: View {
             List {
                 Section {
                     VStack(alignment: .leading, spacing: Theme.Space.tiny) {
-                        Text("ShopList").font(Theme.Typography.title).accessibilityAddTraits(.isHeader)
+                        Text("Jot & Shop").font(Theme.Typography.title).accessibilityAddTraits(.isHeader)
                         Text(greeting).font(Theme.Typography.detail)
                         if let started = items.map(\.createdAt).min() {
                             Text("Started \(started.formatted(date: .abbreviated, time: .omitted))")

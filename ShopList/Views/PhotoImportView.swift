@@ -168,7 +168,7 @@ import AVFoundation
             guard !Task.isCancelled else { return }
             guard authorized else {
                 cameraPermissionDenied = true
-                model.errorMessage = "Camera access is disabled. Enable Camera for ShopList in Settings, then retry, or choose a photo from your library."
+                model.errorMessage = "Camera access is disabled. Enable Camera for Jot & Shop in Settings, then retry, or choose a photo from your library."
                 return
             }
             cameraPermissionDenied = false

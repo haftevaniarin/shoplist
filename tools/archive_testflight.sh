@@ -9,7 +9,7 @@ fi
 
 PROJECT_ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 export DEVELOPER_DIR="${DEVELOPER_DIR:-/Applications/Xcode.app/Contents/Developer}"
-ARCHIVE_PATH="${1:-$PROJECT_ROOT/build/ShopList-$(date +%Y%m%d-%H%M%S).xcarchive}"
+ARCHIVE_PATH="${1:-$PROJECT_ROOT/build/JotAndShop-$(date +%Y%m%d-%H%M%S).xcarchive}"
 
 if [[ -e "$ARCHIVE_PATH" ]]; then
     echo "Archive already exists: $ARCHIVE_PATH. Choose a new path." >&2

@@ -1,4 +1,4 @@
-# Shop List privacy policy
+# Jot & Shop privacy policy
 
 Draft for the app owner to review before publication. Add a support email address under Contact and publish at a public HTTPS URL.
 
@@ -6,7 +6,7 @@ Last updated: November 15, 2026.
 
 ## Your shopping data
 
-Shop List stores your current shopping list and past lists on your device. The app has no account system or developer-operated server and does not send shopping data to the developer. It contains no advertising, tracking, or analytics SDKs.
+Jot & Shop stores your current shopping list and past lists on your device. The app has no account system or developer-operated server and does not send shopping data to the developer. It contains no advertising, tracking, or analytics SDKs.
 
 ## Camera and photos
 
