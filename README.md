@@ -1,4 +1,4 @@
-# ShopList
+# Jot & Shop
 
 Native grocery list for iOS 17+, using Swift, SwiftUI, SwiftData, Vision, VisionKit, and PhotosUI. No third-party dependencies, accounts, backend, or cloud sync.
 

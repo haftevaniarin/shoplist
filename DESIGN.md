@@ -1,4 +1,4 @@
-# The ShopList market theme
+# The Jot & Shop market theme
 
 Basil green, roasted tangerine, warm cream, and a smiling basket make the app feel like a friendly farmers market. Pastels belong on category surfaces; darker inks carry the text and controls. Dark mode uses warm charcoal and brighter inks. SF Rounded, 18–28pt corners, and generous tap targets keep the visual language consistent.
 

@@ -13,7 +13,7 @@
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>$(PRODUCT_NAME)</string>
+	<string>$(APP_DISPLAY_NAME)</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
@@ -27,9 +27,9 @@
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>NSCameraUsageDescription</key>
-	<string>ShopList uses the camera to scan your shopping note and find items. Text recognition happens on your device, and you review items before adding them.</string>
+	<string>$(APP_DISPLAY_NAME) uses the camera to scan your shopping note and find items. Text recognition happens on your device, and you review items before adding them.</string>
 	<key>NSPhotoLibraryUsageDescription</key>
-	<string>Choose a photo of your shopping note so ShopList can read its items on your device. Only the photo you select is used.</string>
+	<string>Choose a photo of your shopping note so $(APP_DISPLAY_NAME) can read its items on your device. Only the photo you select is used.</string>
 	<key>UIApplicationSceneManifest</key>
 	<dict>
 		<key>UIApplicationSupportsMultipleScenes</key>
