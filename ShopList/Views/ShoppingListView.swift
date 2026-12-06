@@ -217,6 +217,8 @@ struct ShoppingListView: View {
                 }
             }
         }, onEdit: { edit(item) }, onDelete: { model.delete([item], context: context) })
+        .listRowInsets(EdgeInsets(top: 0, leading: Theme.Space.regular,
+                                 bottom: 0, trailing: Theme.Space.regular))
         .listRowBackground(
             UnevenRoundedRectangle(bottomLeadingRadius: isLast ? Theme.Radius.card : 0,
                                    bottomTrailingRadius: isLast ? Theme.Radius.card : 0)

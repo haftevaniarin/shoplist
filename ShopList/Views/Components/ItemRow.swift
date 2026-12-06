@@ -70,7 +70,7 @@ struct ItemRow: View {
             .accessibilityHint("Change the name, quantity, unit, or category.")
             .accessibilityIdentifier("edit-item-\(ItemParser.normalizedName(item.name))")
         }
-        .padding(.vertical, Theme.Space.small)
+        .padding(.vertical, Theme.Space.tiny)
         .opacity(appeared ? 1 : 0)
         .scaleEffect(appeared || reduceMotion ? 1 : 0.96)
         .offset(x: appeared || reduceMotion ? 0 : imported ? 28 : 0,

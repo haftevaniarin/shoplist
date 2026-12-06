@@ -25,6 +25,10 @@ DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer xcodebuild \
 
 See [the TestFlight release guide](docs/TESTFLIGHT.md) for release configuration, archive/upload steps, tester notes, and remaining account and physical-device checks. Version and build numbers are managed in `Config/App.xcconfig`.
 
+## Privacy policy website
+
+The [standalone privacy page](privacy-site/index.html) is ready for GitHub Pages. Follow the [publishing instructions](privacy-site/README.md) to host it in a separate public repository using a free `github.io` address while keeping this app repository private.
+
 ## Try it
 
 - Type `2 milk`, `milk x2`, or `eggs, bread, bananas`, then press Return. The keyboard stays open. Multiline pasted notes work too.
