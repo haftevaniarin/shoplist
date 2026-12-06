@@ -2,29 +2,27 @@
 
 A standalone, responsive privacy policy and support page for GitHub Pages. No build step, packages, scripts, custom domain, or third-party fonts are needed.
 
-## Publish with GitHub
+## Publish from the existing shoplist repository
 
-The app repository is private. For free hosting without publishing the app source, create a separate **public** repository named `jot-and-shop-privacy` under `haftevaniarin`. Upload the files **inside this folder** to that repository's root, so `index.html` is at the top level.
+The included workflow at `.github/workflows/privacy-pages.yml` publishes just `index.html` and `.nojekyll` from this folder. The app's source code and internal documentation are excluded from the website artifact. No separate repository or custom domain is needed.
 
-1. Review the policy and confirm that the support address `jotandshop@gmail.com` is correct before publishing.
-2. Commit `index.html`, `.nojekyll`, and this README to the new repository's `main` branch.
-3. Open the new repository's **Settings → Pages**.
-4. Choose **Deploy from a branch**, select **main** and **/(root)**, then **Save**.
-5. Wait for GitHub Pages to finish deploying. Open the page and check that the email link works.
+1. Review the policy and support address `jotandshop@gmail.com`.
+2. In [shoplist Pages settings](https://github.com/haftevaniarin/shoplist/settings/pages), change **Build and deployment → Source** to **GitHub Actions**. Leave **Custom domain** empty and keep HTTPS enabled.
+3. Commit this folder and `.github/workflows/privacy-pages.yml`, then push or merge them into the repository's **main** branch. The workflow runs automatically when the page or workflow changes on `main`.
+4. Open [Actions](https://github.com/haftevaniarin/shoplist/actions), select **Deploy privacy page**, and wait for the deployment to succeed. If the changes were already on `main` before you enabled Pages, select **Run workflow**, choose **main**, and run it manually.
+5. Open the deployed URL and check that the page and support email link work.
 
-The expected URL for that account and repository name is:
+The expected URL is:
 
 ```text
-https://haftevaniarin.github.io/jot-and-shop-privacy/
+https://haftevaniarin.github.io/shoplist/
 ```
 
-Use the URL GitHub shows in Pages settings if you choose a different repository name. You do not need a custom domain; leave the custom-domain field blank and keep HTTPS enabled.
+Use the URL shown by the successful deployment if it differs. Keeping the source repository private requires a GitHub plan that supports Pages for private repositories. The privacy website itself must be publicly accessible.
 
-Once live, enter that URL as the **Privacy Policy URL** in App Store Connect. The page also has a support contact, so it can serve as your **Support URL**. Add an accessible Privacy Policy link in the iOS app pointing to the live URL before submission.
+Once live, enter the URL as the **Privacy Policy URL** in App Store Connect. The page also has a support contact, so it can serve as your **Support URL**. Add an accessible Privacy Policy link in the iOS app pointing to the live URL before submission.
 
-To update the published policy, edit `index.html` in the public repository and commit to `main`. GitHub Pages will redeploy automatically. Keep the last-updated date accurate.
-
-The page in this folder is not automatically published by changes to the private app repository. Copy any later edits into the public website repository.
+To update the policy, edit `privacy-site/index.html` and push or merge to `main`. GitHub Pages will redeploy automatically. Keep the last-updated date accurate. Changes on other branches do not publish.
 
 GitHub instructions: [Configure a publishing source](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 

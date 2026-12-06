@@ -27,7 +27,7 @@ See [the TestFlight release guide](docs/TESTFLIGHT.md) for release configuration
 
 ## Privacy policy website
 
-The [standalone privacy page](privacy-site/index.html) is ready for GitHub Pages. Follow the [publishing instructions](privacy-site/README.md) to host it in a separate public repository using a free `github.io` address while keeping this app repository private.
+The [standalone privacy page](privacy-site/index.html) is ready for GitHub Pages. Follow the [publishing instructions](privacy-site/README.md) to enable the included Actions workflow in this repository. It publishes only the website files at `https://haftevaniarin.github.io/shoplist/`; no separate repository or domain is needed.
 
 ## Try it
 
