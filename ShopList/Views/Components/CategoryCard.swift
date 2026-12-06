@@ -10,7 +10,7 @@ struct CategoryCard: View {
         HStack(spacing: Theme.Space.medium) {
             Image(systemName: palette.symbol)
                 .font(Theme.Typography.heading)
-                .frame(width: 40, height: 40)
+                .frame(width: 32, height: 32)
                 .background(palette.ink.opacity(0.08), in: RoundedRectangle(cornerRadius: Theme.Radius.field))
                 .accessibilityHidden(true)
             Text(category.rawValue).font(Theme.Typography.heading).fixedSize(horizontal: false, vertical: true)
@@ -18,7 +18,8 @@ struct CategoryCard: View {
             CountBadge(count: count, fill: palette.ink.opacity(0.08), ink: palette.ink)
         }
         .foregroundStyle(palette.ink)
-        .padding(Theme.Space.regular)
+        .padding(.horizontal, Theme.Space.regular)
+        .padding(.vertical, Theme.Space.small)
         .background(palette.fill, in: UnevenRoundedRectangle(topLeadingRadius: Theme.Radius.card, topTrailingRadius: Theme.Radius.card))
         .accessibilityElement(children: .ignore)
         .accessibilityLabel("\(category.rawValue), \(count) \(count == 1 ? "item" : "items")")

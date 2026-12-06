@@ -14,6 +14,7 @@
 		19017F1D7C67ABFE8D7A7D40 /* ShopListTests/Core/CategoryClassifierTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E6833E1DB13B8E2717E9D6B /* ShopListTests/Core/CategoryClassifierTests.swift */; };
 		2083276310DE995542D489D6 /* ShopList/Views/PhotoImportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 060842AA9D45970DFC44F70D /* ShopList/Views/PhotoImportView.swift */; };
 		27322F983C7201FCDDBD0D59 /* ShopListUITests/ShopListUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7158D8E941C9E8BE5284831F /* ShopListUITests/ShopListUITests.swift */; };
+		2839B1552A493D516B589690 /* ShopList/Resources/PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 8E1A3F4FF7E3D990AA469EB3 /* ShopList/Resources/PrivacyInfo.xcprivacy */; };
 		2D68A9D49CE4BA4B151D5A06 /* ShopList/Services/MockOCR.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24BFCAF7EACBE03C8BD48BEC /* ShopList/Services/MockOCR.swift */; };
 		2E306792A9BCAB11A6759740 /* ShopList/ViewModels/PhotoImportViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 846397E638DD09E244DBEB2D /* ShopList/ViewModels/PhotoImportViewModel.swift */; };
 		2FD4B132723EBF1EADD1E125 /* ShopList/Services/Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5AAC1A4AC5195549C115D030 /* ShopList/Services/Persistence.swift */; };
@@ -44,7 +45,6 @@
 		F41E2E9151E7B19170B2EF5C /* ShopList/Services/OCRService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8591F11BA004E4AB3503697 /* ShopList/Services/OCRService.swift */; };
 		FC3C87AB089558CF3C1199A9 /* ShopList/Core/ItemParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE15B318B70CB48023733A97 /* ShopList/Core/ItemParser.swift */; };
 		FF4B2BA923C70D3E9F8593C7 /* ShopList/Views/RapidEntryField.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7BC127C376CA9647936F6C04 /* ShopList/Views/RapidEntryField.swift */; };
-		2839B1552A493D516B589690 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 8E1A3F4FF7E3D990AA469EB3; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -88,8 +88,10 @@
 		7BC127C376CA9647936F6C04 /* ShopList/Views/RapidEntryField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopList/Views/RapidEntryField.swift; sourceTree = SOURCE_ROOT; };
 		846397E638DD09E244DBEB2D /* ShopList/ViewModels/PhotoImportViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopList/ViewModels/PhotoImportViewModel.swift; sourceTree = SOURCE_ROOT; };
 		8D49102B5041357D59CD57DF /* ShopList/Views/Components/EmptyBasketView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopList/Views/Components/EmptyBasketView.swift; sourceTree = SOURCE_ROOT; };
+		8E1A3F4FF7E3D990AA469EB3 /* ShopList/Resources/PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = ShopList/Resources/PrivacyInfo.xcprivacy; sourceTree = SOURCE_ROOT; };
 		8E21BB9E0FC2049EB76BEDE9 /* ShopListTests/OCRServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopListTests/OCRServiceTests.swift; sourceTree = SOURCE_ROOT; };
 		976F2071F66A26E7D1D2A411 /* ShopList/Views/Components/PillButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopList/Views/Components/PillButton.swift; sourceTree = SOURCE_ROOT; };
+		9788083BD201345E7D7C8B3C /* Config/App.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config/App.xcconfig; sourceTree = SOURCE_ROOT; };
 		9AB537FA8D29DEFC0C601CB5 /* ShopList/Theme/Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopList/Theme/Theme.swift; sourceTree = SOURCE_ROOT; };
 		A317E7E6B83E9AB8C6F2D007 /* ShopList/Views/ScreenPreviews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopList/Views/ScreenPreviews.swift; sourceTree = SOURCE_ROOT; };
 		AA4ACA445B3FBAF47CDE31AC /* README.md */ = {isa = PBXFileReference; lastKnownFileType = text; path = README.md; sourceTree = SOURCE_ROOT; };
@@ -109,8 +111,6 @@
 		E88FDA39CF56092386D4D398 /* ShopList/Models/ArchivedShoppingList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopList/Models/ArchivedShoppingList.swift; sourceTree = SOURCE_ROOT; };
 		EA990E94ADE35175F62ECD54 /* ShopList/Views/ListHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopList/Views/ListHistoryView.swift; sourceTree = SOURCE_ROOT; };
 		F6B73B58E121985EE767A2AE /* ShopList/Models/ShoppingItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShopList/Models/ShoppingItem.swift; sourceTree = SOURCE_ROOT; };
-		8E1A3F4FF7E3D990AA469EB3 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = ShopList/Resources/PrivacyInfo.xcprivacy; sourceTree = SOURCE_ROOT; };
-		9788083BD201345E7D7C8B3C /* App.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config/App.xcconfig; sourceTree = SOURCE_ROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -226,7 +226,7 @@
 			children = (
 				CEC50E6192F90A952CB842AF /* ShopList/ShopListApp.swift */,
 				79AD6AC25C9EBEF419102461 /* ShopList/Info.plist */,
-				9788083BD201345E7D7C8B3C /* App.xcconfig */,
+				9788083BD201345E7D7C8B3C /* Config/App.xcconfig */,
 				AA4ACA445B3FBAF47CDE31AC /* README.md */,
 				31B649CE64986CE8F76FE8F6 /* DESIGN.md */,
 				BCFA14070C8F570C520EF850 /* Package.swift */,
@@ -238,7 +238,7 @@
 			isa = PBXGroup;
 			children = (
 				B18A81EBF5DCFDED5248A4EB /* ShopList/Resources/MockOCR.txt */,
-				8E1A3F4FF7E3D990AA469EB3 /* PrivacyInfo.xcprivacy */,
+				8E1A3F4FF7E3D990AA469EB3 /* ShopList/Resources/PrivacyInfo.xcprivacy */,
 				76F6957722B1FD5197D4F7B0 /* ShopList/Resources/Assets.xcassets */,
 				C07EE0B97CF4AB979E669E15 /* ShopList/Resources/LaunchScreen.storyboard */,
 			);
@@ -383,7 +383,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				002E915FB39C04281515438D /* ShopList/Resources/MockOCR.txt in Resources */,
-				2839B1552A493D516B589690 /* PrivacyInfo.xcprivacy in Resources */,
+				2839B1552A493D516B589690 /* ShopList/Resources/PrivacyInfo.xcprivacy in Resources */,
 				9080F5584AA3C0FACDA9F5E8 /* ShopList/Resources/Assets.xcassets in Resources */,
 				F2D1515D6F42F994B1E49DCE /* ShopList/Resources/LaunchScreen.storyboard in Resources */,
 			);
@@ -591,13 +591,15 @@
 		};
 		993F6A18F7A5E82510CE775D /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 9788083BD201345E7D7C8B3C /* App.xcconfig */;
+			baseConfigurationReference = 9788083BD201345E7D7C8B3C /* Config/App.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = ShopList/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Jot & Shop";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.shopping";
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -616,7 +618,7 @@
 		};
 		B6DE3BB9BD911247BE9BAFF1 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 9788083BD201345E7D7C8B3C /* App.xcconfig */;
+			baseConfigurationReference = 9788083BD201345E7D7C8B3C /* Config/App.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_STYLE = Automatic;
@@ -624,6 +626,8 @@
 				ENABLE_TESTABILITY = YES;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = ShopList/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Jot & Shop";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.shopping";
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
